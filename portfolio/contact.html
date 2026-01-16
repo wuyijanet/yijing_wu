@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yijing Wu - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+	<script src="https://kit.fontawesome.com/a2c653daa5.js" crossorigin="anonymous"></script>
+	<link rel="stylesheet" href="../css/contact style.css">
+	  
+  </head>
+	
+	
+ 
+  <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-lg">
+    <a class="navbar-brand" href="#">Yijing Wu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+        <!-- dropdowns -->
+		<div class="dropdown">
+    	<a class="btn btn-secondary dropdown-toggle custom-btn" href="homepage.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Home
+    	</a>
+    	<ul class="dropdown-menu">
+        	<li><a class="dropdown-item" href="homepage.html#hero">About Me</a></li>
+        	<li><a class="dropdown-item" href="homepage.html#internship">Internship Experience</a></li>
+        	<li><a class="dropdown-item" href="homepage.html#skills">Skills</a></li>
+        	<li><a class="dropdown-item" href="homepage.html#contact">Contact Me</a></li>
+    	</ul>
+	</div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="gallery.html">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="resume.html">Resume</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="news.html">News</a>
+        </li>
+      </ul>
+		<a class="btn btn-outline-dark" href="contact.html">Let's Talk</a>
+    </div>
+  </div>
+</nav>
+
+	
+<!-- contact me -->	
+<body>
+  <div class="main-container">
+    <div class="contact-title">
+      <h2 class="display-5 fw-bold mb-4">Contact Me</h2>
+    </div>
+
+    <!-- Contact Info Table -->
+    <table class="table table-bordered contact-table">
+      <thead>
+        <tr>
+          <th>Contact Info</th>
+          <th>Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Name</td>
+          <td>Yijing Wu</td>
+        </tr>
+        <tr>
+          <td>Email</td>
+          <td>yijing.wu@toronto.ca</td>
+        </tr>
+        <tr>
+          <td>Phone</td>
+          <td>+1 123 456 7890</td>
+        </tr>
+      </tbody>
+    </table>
+
+	  
+<!-- social media icons -->	  
+<div class="col-sm-4 mt-4">
+                <div class="social-media">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+					<a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+					<a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>  
+	  
+<!-- Contact Form -->
+<form class="row g-3 needs-validation" novalidate>
+  <div class="col-md-4 position-relative">
+    <label for="validationTooltip01" class="form-label">First name</label>
+	<!--tooltip -->
+    <input type="text" class="form-control" id="validationTooltip01" value="Janet" required>
+    <div class="valid-tooltip">
+      Looks good!
+    </div>
+  </div>
+  <div class="col-md-4 position-relative">
+    <label for="validationTooltip02" class="form-label">Last name</label>
+	<!--tooltip -->
+    <input type="text" class="form-control" id="validationTooltip02" value="Wu" required>
+    <div class="valid-tooltip">
+      Looks good!
+    </div>
+  </div>
+  <div class="col-md-4 position-relative">
+    <label for="validationTooltipUsername" class="form-label">Email</label>
+    <div class="input-group has-validation">
+      <span class="input-group-text" id="validationTooltipUsernamePrepend">@</span>
+	  <!--tooltip -->
+      <input type="text" class="form-control" id="validationTooltipUsername" aria-describedby="validationTooltipUsernamePrepend" required>
+      <div class="invalid-tooltip">
+        Please provide a valid email.
+      </div>
+    </div>
+  </div>
+
+
+	  <div class="col-md-12 position-relative">
+    <label for="validationTooltip03" class="form-label">Messge</label>
+	<!--tooltip -->
+    <input type="text" class="form-control" id="validationTooltip03" required>
+    <div class="invalid-tooltip">
+      Please type message here.
+    </div>
+  </div>
+  
+  <div class="col-12">
+	  <!--tooltip -->
+    <button class="btn btn-primary" type="submit" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Click here to email Yijing Wu">Submit form</button>
+  </div>
+</form>
+  </div>
+
+
+<script>
+  (function () {
+    'use strict';
+	  const forms = document.querySelectorAll('.needs-validation');
+	  Array.from(forms).forEach(function (form) {
+      form.addEventListener('submit', function (event) {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated');
+      }, false);
+    });
+  })();
+	
+	
+	
+	
+	document.addEventListener('DOMContentLoaded', function () {
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+});
+
+</script>
+
+	  
+	 <!-- footer -->	  
+<footer class="text-center p-3 bg-body-tertiary">
+	 <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+      <li class="nav-item"><a href="homepage.html" class="nav-link px-2 text-body-secondary">Home</a></li>
+      <li class="nav-item"><a href="gallery.html" class="nav-link px-2 text-body-secondary">Gallery</a></li>
+      <li class="nav-item"><a href="resume.html" class="nav-link px-2 text-body-secondary">Resume</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
+      <li class="nav-item"><a href="news.html" class="nav-link px-2 text-body-secondary">News</a></li>
+    </ul>
+    <div>© 2024. Yijing Wu.</div>
+</footer>
+	   
+	  
+  
+	  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
