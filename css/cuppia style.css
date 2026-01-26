@@ -1,0 +1,256 @@
+section [class^="container"] {
+    padding: 4rem 2rem;
+}
+@media screen and (min-width: 1024px) {
+  section [class^="container"] {
+    padding: 4rem;
+  }
+  nav [class^="container"] {
+    padding: 0 4rem;
+  }
+}
+
+section:not(:first-of-type) {
+    text-align: center;
+}
+
+section:nth-child(2n) {
+    background-color: #FFDADB;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+section .card,
+.btn-outline-dark {
+    border: 2px solid #000000;
+    box-shadow: 4px 4px #ffdadb;
+}
+
+section .card {
+    max-width: 22rem;
+    margin-inline: auto;
+}
+
+/* NAVBAR */
+.custom-btn {
+    background-color: #ffdadb !important; 
+    color: #000 !important; 
+    border: none; 
+    font-size: 1.1rem; 
+}
+
+.custom-btn:hover {
+    background-color: #ffdadb !important; 
+    color: #000 !important; 
+}
+.navbar {
+    background-color: #ffffff;
+}
+
+.navbar-nav .nav-link {
+    color: #000000;
+    font-size: 1.1rem;
+}
+.navbar-nav .nav-link:hover {
+  color:#000;
+    background-color: #ffdadb;
+  border-radius: 10px;
+}
+
+@media screen and (min-width: 1200px) {
+  .navbar-nav .nav-item {
+    padding: 0 1rem;
+  }
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body{
+  background-color:#ffdadb;
+  margin:0;
+}
+
+.navbar{
+  background:#fff;
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.simple-hero{
+  padding-top: 110px; /* 给 fixed navbar 留空间 */
+  padding-bottom: 24px;
+}
+
+.section-block{
+  padding: 18px 0 34px;
+}
+
+.panel{
+  border: 2px solid #000;
+  box-shadow: 4px 4px #ffdadb;
+  background:#fff;
+  border-radius:16px;
+  padding: 14px;
+}
+
+.embed-wrap{
+  width:100%;
+  height: 80vh;     /* PPT区域高度，想更高就调大 */
+  min-height: 520px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid #000;
+}
+
+.embed-iframe{
+  width:100%;
+  height:100%;
+  border:0;
+  display:block;
+}
+
+.project-video{
+  width: 100%;
+  max-width: 1000px;
+  display: block;
+  margin: 40px auto;
+  border-radius: 18px;
+  border: 2px solid #000;
+  box-shadow: 6px 6px #ffdadb;
+}
+
+
+
+/* HERO layout */
+.hero-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  gap:10px;
+}
+
+.back-btn{
+  align-self:flex-start;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:8px 12px;
+  border:2px solid #000;
+  border-radius:999px;
+  background:#fff;
+  box-shadow: 4px 4px #ffdadb;
+  margin-bottom: 18px;
+}
+
+.back-btn:hover{
+  background:#ffdadb;
+}
+
+.hero-meta{
+  font-size: 14px;
+  opacity: .75;
+}
+
+.hero-meta .dot{
+  margin: 0 8px;
+}
+
+.hero-desc{
+  max-width: 820px;
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: .9;
+}
+
+.hero-tags{
+  margin-top: 14px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.tag{
+  display:inline-block;
+  padding:6px 10px;
+  border:1.5px solid #000;
+  border-radius:999px;
+  background:#fff;
+  font-size: 13px;
+}
+
+/* panel title */
+.panel-title{
+  text-align:left;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 6px 0 12px;
+}
+
+/* Make video look like the PDF frame */
+.project-video{
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  margin: 0;                /* ✅ 不要用 40px auto，否则会和 panel 不一致 */
+  border-radius: 14px;
+  border: 2px solid #000;
+}
+
+/* optional: consistent spacing inside panel */
+.panel{
+  padding: 16px;
+}
+
+.video-wrapper{
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 */
+}
+
+.video-wrapper iframe{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px; /* 和你 panel 风格一致 */
+  border: 0;
+}
+
+
+
+/* FOOTER */
+footer.text-center.p-3.bg-body-tertiary {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+footer.text-center.p-3.bg-body-tertiary .nav-link {
+    color: #000000 !important;
+}
+
+footer.text-center.p-3.bg-body-tertiary .nav-link:hover {
+    color:#000;
+    background-color: #ffdadb;
+  border-radius: 10px;
+}

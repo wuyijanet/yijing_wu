@@ -1,0 +1,274 @@
+/* =========================
+   BASE
+========================= */
+:root{
+  --pink: #ffdadb;
+  --black: #000;
+  --white: #fff;
+  --shadow: 4px 4px var(--pink);
+  --radius-lg: 16px;
+  --radius-md: 14px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  background: var(--pink);
+  color: var(--black);
+}
+
+a{
+  color: var(--black);
+  text-decoration: none;
+}
+
+/* 全站 section 的 container 节奏 */
+section [class^="container"]{
+  padding: 4rem 2rem;
+}
+@media (min-width: 1024px){
+  section [class^="container"]{ padding: 4rem; }
+  nav [class^="container"]{ padding: 0 4rem; }
+}
+
+/* 你如果不想交替背景，就保持透明（全站粉色底来自 body） */
+section{ background: transparent; }
+
+/* ❌ 不建议用 nth-child(2n)，结构一变就会错
+section:nth-child(2n) { background-color: #FFDADB; }
+*/
+
+/* =========================
+   NAVBAR (保留你原风格)
+========================= */
+.navbar{
+  background-color: var(--white);
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.custom-btn{
+  background-color: var(--pink) !important;
+  color: var(--black) !important;
+  border: none;
+  font-size: 1.1rem;
+}
+.custom-btn:hover{
+  background-color: var(--pink) !important;
+  color: var(--black) !important;
+}
+
+.navbar-nav .nav-link{
+  color: var(--black);
+  font-size: 1.1rem;
+}
+.navbar-nav .nav-link:hover{
+  color: var(--black);
+  background-color: var(--pink);
+  border-radius: 10px;
+}
+
+@media (min-width: 1200px){
+  .navbar-nav .nav-item{ padding: 0 1rem; }
+  .navbar-brand{ font-size: 1.5rem; }
+}
+
+.btn-outline-dark{
+  border: 2px solid var(--black);
+  box-shadow: var(--shadow);
+}
+
+/* =========================
+   HERO (项目页顶部)
+========================= */
+.simple-hero{
+  padding-top: 110px; /* 给 fixed navbar 留空间 */
+  padding-bottom: 18px;
+}
+
+.hero-inner{
+  max-width: 1040px;
+}
+
+.back-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border: 2px solid var(--black);
+  background: var(--white);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.hero-meta{
+  opacity: .85;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+}
+.hero-meta .dot{ opacity: .6; }
+
+.hero-desc{
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.7;
+  opacity: .92;
+}
+
+.hero-tags{
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.tag{
+  padding: 8px 14px;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 14px;
+  box-shadow: 3px 3px var(--pink);
+}
+
+/* =========================
+   SECTION + PANEL (黑边阴影框)
+========================= */
+.section-block{
+  width: 100%;
+}
+
+/* 只让标题/副标题居中，正文默认左对齐（更稳） */
+.section-title{
+  font-weight: 900;
+  font-size: 24px;
+  margin: 0 0 8px;
+  text-align: center;
+}
+.section-sub{
+  margin: 0 0 18px;
+  opacity: .75;
+  text-align: center;
+}
+
+/* 需要左对齐正文时，在 HTML 里给 panel 加 class="content-left" */
+.content-left{
+  text-align: left;
+}
+
+/* 项目内容卡片框 */
+.panel{
+  max-width: 1040px;
+  margin: 0 auto;
+  border: 2px solid var(--black);
+  border-radius: var(--radius-lg);
+  background: var(--white);
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+
+@media (max-width: 768px){
+  .panel{ padding: 16px; }
+}
+
+/* 卡片（如果你项目页也会用 card） */
+section .card{
+  border: 2px solid var(--black);
+  box-shadow: var(--shadow);
+  max-width: 22rem;
+  margin-inline: auto;
+}
+
+/* =========================
+   PDF / EMBED
+========================= */
+.embed-wrap{
+  width: 100%;
+  border: 2px solid var(--black);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--white);
+}
+
+/* PDF iframe */
+.embed-iframe{
+  width: 100%;
+  height: 820px;
+  border: 0;
+  display: block;
+  background: var(--white);
+}
+
+@media (max-width: 768px){
+  .embed-iframe{ height: 560px; }
+}
+
+/* =========================
+   VIDEO / IFRAME WRAPPER (自适应)
+========================= */
+.video-wrapper{
+  width: 100%;
+  border: 2px solid var(--black);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #000; /* 防止加载时白边难看 */
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.video-wrapper iframe,
+.video-wrapper video{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* 如果你有 <video class="project-video"> 也兼容 */
+.project-video{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-md);
+}
+
+/* =========================
+   BUTTON ROW (下载按钮一行)
+========================= */
+.btn-row{
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.btn-row .btn-outline-dark{
+  background: var(--white);
+}
+
+/* =========================
+   FOOTER (保留你原风格 + 加点上间距)
+========================= */
+footer.text-center.p-3.bg-body-tertiary{
+  background-color: var(--white) !important;
+  color: var(--black) !important;
+  margin-top: 26px; /* ✅ footer 和上面内容拉开距离 */
+}
+
+footer.text-center.p-3.bg-body-tertiary .nav-link{
+  color: var(--black) !important;
+}
+
+footer.text-center.p-3.bg-body-tertiary .nav-link:hover{
+  color: var(--black);
+  background-color: var(--pink);
+  border-radius: 10px;
+}

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive eBook – Iceland</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a2c653daa5.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="css/cuppia style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR（你的原样保留） -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container-lg">
+    <a class="navbar-brand" href="index.html">Yijing Wu</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <div class="dropdown">
+            <a class="btn btn-secondary dropdown-toggle custom-btn" href="index.html" role="button" data-bs-toggle="dropdown">
+              Home
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="index.html#hero">About Me</a></li>
+              <li><a class="dropdown-item" href="index.html#internship">Internship Experience</a></li>
+              <li><a class="dropdown-item" href="index.html#skills">Skills</a></li>
+              <li><a class="dropdown-item" href="index.html#contact">Contact Me</a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="CV.html">CV</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+
+      <a class="btn btn-outline-dark" href="contact.html">Let's Talk</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="simple-hero">
+  <div class="container hero-inner">
+
+    <!-- back button -->
+    <a class="back-btn" href="portfolio.html">
+      <i class="fa-solid fa-arrow-left"></i>
+      Back to Portfolio
+    </a>
+
+    <h1 class="display-5 fw-bold mb-2">Interactive eBook – Iceland: Fire, Ice, and Life</h1>
+
+    <p class="hero-meta mb-2">
+      <span><i class="fa-regular fa-user"></i> Yijing Wu</span>
+      <span class="dot">•</span>
+      <span><i class="fa-regular fa-calendar"></i> May 2024 – Jun 2024</span>
+      <span class="dot">•</span>
+      <span><i class="fa-regular fa-pen-to-square"></i> Interactive eBook / Adobe InDesign</span>
+    </p>
+
+    <!-- ✅ 改成 interactive ebook 的简介（更像项目概述，不空话） -->
+    <p class="hero-desc mb-0">
+      An interactive eBook created in Adobe InDesign based on the theme “Iceland: Fire, Ice, and Life.”
+      The project combines editorial layout, photography, and multimedia elements (video, audio, and hyperlinks)
+      to present Iceland’s landscapes, wildlife, and travel experience in a digital reading format.
+    </p>
+
+    <div class="hero-tags">
+      <span class="tag">Adobe InDesign</span>
+      <span class="tag">Interactive eBook</span>
+      <span class="tag">Editorial Layout</span>
+      <span class="tag">Multimedia</span>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- 1) PDF PREVIEW（先展示你现有 PDF） -->
+<section class="section-block">
+  <div class="container">
+    <div class="panel">
+
+      <h2 class="section-title">eBook Preview (PDF)</h2>
+      <p class="section-sub">A static preview of the layout and visual design.</p>
+
+      <div class="embed-wrap">
+        <iframe
+          class="embed-iframe"
+          src="assets/interactive-ebook.pdf"
+          title="Interactive eBook PDF"
+          loading="lazy">
+        </iframe>
+      </div>
+
+ 
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 2) 解释：为什么视频在网页PDF预览里播放不了 + 提供下载 -->
+<section class="section-block">
+  <div class="container">
+    <div class="panel content-left">
+
+      <h2 class="section-title">About the Interactive Version</h2>
+      
+      <p style="max-width: 900px; margin: 0 auto; line-height: 1.7;">
+        This eBook was originally designed with interactive elements such as embedded video, audio, and clickable links.
+        However, most browsers and GitHub Pages PDF previews do not fully support multimedia playback inside embedded PDFs.
+        To experience the complete interactive version, please download the eBook file below and open it using a compatible reader.
+      </p>
+
+      <!-- ✅ Download Interactive eBook (Google Drive) -->
+<div class="btn-row" style="margin-top: 14px;">
+  <a class="btn btn-outline-dark"
+     href="https://drive.google.com/uc?export=download&id=1-hCgsMYAsEGLKvqFNzz7wN4BC0ojL554"
+     target="_blank"
+     rel="noopener">
+    Download Interactive eBook (EPUB)
+  </a>
+</div>
+
+
+        <!-- 如果你还有 Interactive PDF 版本，也可以加一个 -->
+        <!--
+        <a class="btn btn-outline-dark"
+           href="assets/interactive-ebook-interactive.pdf"
+           download>
+          Download Interactive PDF
+        </a>
+        -->
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- 3) REFLECTIVE PDF（最后放 reflective） -->
+<section class="section-block">
+  <div class="container">
+    <div class="panel">
+
+      <h2 class="section-title">Reflective Report (PDF)</h2>
+      <p class="section-sub">Design process, multimedia choices, and reflection.</p>
+
+      <div class="embed-wrap">
+        <iframe class="embed-iframe"
+                src="assets/interactive-ebook-reflective.pdf"
+                title="Interactive eBook Reflective PDF"
+                loading="lazy">
+        </iframe>
+      </div>
+
+   
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="text-center p-3 bg-body-tertiary">
+  <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+    <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Home</a></li>
+    <li class="nav-item"><a href="CV.html" class="nav-link px-2 text-body-secondary">CV</a></li>
+    <li class="nav-item"><a href="portfolio.html" class="nav-link px-2 text-body-secondary">Portfolio</a></li>
+    <li class="nav-item"><a href="contact.html" class="nav-link px-2 text-body-secondary">Contact</a></li>
+  </ul>
+  <div>© 2026. Yijing Wu.</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

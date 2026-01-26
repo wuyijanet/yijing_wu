@@ -1,0 +1,323 @@
+
+/* ---------- Base ---------- */
+:root{
+  --pink: #ffdadb;
+  --black: #000;
+  --white: #fff;
+  --shadow: 4px 4px var(--pink);
+  --radius-lg: 16px;
+  --radius-md: 14px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  background: var(--pink);
+  color: var(--black);
+}
+
+a{
+  color: var(--black);
+  text-decoration: none;
+}
+
+/* Container spacing (统一节奏，不分块) */
+section [class^="container"]{
+  padding: 2.5rem 2rem;
+}
+@media (min-width: 1024px){
+  section [class^="container"]{ padding: 2.8rem 4rem; }
+  nav [class^="container"]{ padding: 0 4rem; }
+}
+
+/* 不要交替背景、不做分段色块 */
+section{ background: transparent; }
+
+/* ---------- Navbar (keep your style) ---------- */
+.navbar{
+  background: var(--white);
+  border-bottom: 1px solid rgba(0,0,0,.08);
+}
+
+.custom-btn{
+  background-color: var(--pink) !important;
+  color: var(--black) !important;
+  border: none;
+  font-size: 1.1rem;
+}
+.custom-btn:hover{
+  background-color: var(--pink) !important;
+  color: var(--black) !important;
+}
+
+.navbar-nav .nav-link{
+  color: var(--black);
+  font-size: 1.1rem;
+}
+.navbar-nav .nav-link:hover{
+  color: var(--black);
+  background-color: var(--pink);
+  border-radius: 10px;
+}
+
+@media (min-width: 1200px){
+  .navbar-nav .nav-item{ padding: 0 1rem; }
+  .navbar-brand{ font-size: 1.5rem; }
+}
+
+.btn-outline-dark{
+  border: 2px solid var(--black);
+  box-shadow: var(--shadow);
+}
+
+/* ---------- HERO ---------- */
+.simple-hero{
+  padding-top: 110px;  /* 给 fixed navbar 留空间 */
+  padding-bottom: 10px;
+}
+
+.hero-inner{
+  max-width: 1040px;
+}
+
+.hero-topbar{
+  display: flex;
+  justify-content: flex-start; /* back 在左边 */
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.back-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border: 2px solid var(--black);
+  background: var(--white);
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  font-weight: 700;
+}
+
+.hero-center{
+  text-align: center;
+}
+
+.hero-meta{
+  opacity: .85;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+}
+.hero-meta .dot{ opacity: .6; }
+
+.hero-desc{
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.65;
+  opacity: .92;
+}
+
+.hero-tags{
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.tag{
+  padding: 8px 14px;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 14px;
+  box-shadow: 3px 3px var(--pink);
+}
+
+/* ---------- Section Headings ---------- */
+/* 标题居中，但内容区依旧左对齐 */
+.section-title{
+  font-weight: 900;
+  font-size: 24px;
+  margin: 0 0 8px;
+  text-align: center;
+}
+.section-sub{
+  margin: 0 0 18px;
+  opacity: .75;
+  text-align: center;
+}
+
+/* 内容区默认左对齐（避免你之前全局居中导致乱） */
+.content-left{
+  text-align: left;
+}
+
+
+/* ---------- Embedded Website Frame ---------- */
+.site-frame{
+  width: 100%;
+  max-width: 1040px;              /* 跟你 hero-inner 节奏一致 */
+  margin: 18px auto 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--black);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.site-frame__bar{
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border-bottom: 2px solid var(--black);
+  background: var(--white);
+}
+
+.site-frame__bar .dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid rgba(0,0,0,.25);
+}
+.site-frame__bar .red{ background: #ff5f57; }
+.site-frame__bar .yellow{ background: #febc2e; }
+.site-frame__bar .green{ background: #28c840; }
+
+.site-frame__url{
+  margin-left: 10px;
+  font-size: 13px;
+  opacity: .75;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-frame__open{
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background: var(--pink);
+  box-shadow: 3px 3px var(--pink);
+}
+.site-frame__open:hover{
+  opacity: .9;
+}
+
+.site-frame iframe{
+  width: 100%;
+  height: 680px;
+  border: 0;
+  display: block;
+  background: var(--white);
+}
+
+@media (max-width: 768px){
+  .site-frame iframe{ height: 520px; }
+  .site-frame__url{ display: none; }
+}
+
+/* ---------- PDF Embed ---------- */
+.pdf-frame{
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--black);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.pdf-frame__bar{
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 2px solid var(--black);
+  background: var(--white);
+}
+
+.pdf-title{
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pdf-open{
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border: 2px solid var(--black);
+  border-radius: 999px;
+  background: var(--pink);
+  box-shadow: 3px 3px var(--pink);
+}
+.pdf-open:hover{
+  opacity: .9;
+}
+
+.pdf-frame embed{
+  width: 100%;
+  height: 720px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px){
+  .pdf-frame embed{
+    height: 520px;
+  }
+}
+
+
+
+/* ---------- Figma Embed ---------- */
+.figma-frame{
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--black);
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.figma-frame iframe{
+  width: 100%;
+  height: 640px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 768px){
+  .figma-frame iframe{
+    height: 520px;
+  }
+}
+
+/* ---------- Footer ---------- */
+footer.text-center.p-3.bg-body-tertiary{
+  background-color: var(--white) !important;
+  color: var(--black) !important;
+}
+
+footer.text-center.p-3.bg-body-tertiary .nav-link{
+  color: var(--black) !important;
+}
+
+footer.text-center.p-3.bg-body-tertiary .nav-link:hover{
+  color: var(--black);
+  background-color: var(--pink);
+  border-radius: 10px;
+}
